@@ -78,6 +78,12 @@ the guitar is gone, play a note or switch it on again, then click Connect.
 - **Send to guitar** writes the preset to a slot of your choice. HuBox backs up that slot first,
   then sends, waits for the guitar to confirm, and reads it back. Writes sometimes need more than
   one attempt on Windows; HuBox repeats them on its own.
+- **Live** plays your edits on the guitar as you make them. Click *Live*, pick a slot, and select
+  the same slot on the guitar: every change is heard about half a second after you let go of a
+  control. The slot is backed up first, and when you switch Live off HuBox asks whether to put its
+  old preset back or keep what you hear. Each change rewrites the guitar's preset memory, which can
+  only be rewritten a limited number of times, so use Live in focused sessions rather than leaving
+  it on; HuBox counts the writes and reminds you every 2,000.
 - **Library** keeps presets on your PC as `.hhx` files.
 
 ## Getting your presets back
@@ -117,6 +123,7 @@ GitHub account, fill in the form and drag the log file into it.
 
 - Whether installing and starting went smoothly, and on which Windows version.
 - Any write that failed or needed many attempts.
+- How Live feels: is the delay acceptable, and did any change not reach the guitar?
 - Controls whose effect on the guitar does not match what HuBox shows.
 - Anything that was hard to understand.
 
