@@ -74,6 +74,14 @@ the guitar is gone, play a note or switch it on again, then click Connect.
 
 - Click a slot (A1 to F3) to read and edit it. The signal chain runs left to right; click a module
   to see its controls. Double-click a value to put it back.
+- **Rename** a preset by typing in the name field at the top (up to 15 characters). Donner's
+  factory presets all carry the same stored name, so HuBox shows them as *Factory* until you give
+  them a name of your own.
+- **Styles** has 44 ready-made starting sounds in seven groups, from acoustic and jazz clean to
+  high gain, each in the style of a well-known guitarist (search for a player or a sound). The name
+  stored on the guitar describes the sound; the players named have nothing to do with HuBox. Open
+  one, play it with the pickup HuBox suggests, tune it by ear (Live helps), then send it or save it.
+  The values are a starting point and have not been checked by ear yet.
 - **Describe** lets you change the sound with words (warmer, more gain, and so on).
 - **Send to guitar** writes the preset to a slot of your choice. HuBox backs up that slot first,
   then sends, waits for the guitar to confirm, and reads it back. Writes sometimes need more than
@@ -124,6 +132,7 @@ GitHub account, fill in the form and drag the log file into it.
 - Whether installing and starting went smoothly, and on which Windows version.
 - Any write that failed or needed many attempts.
 - How Live feels: is the delay acceptable, and did any change not reach the guitar?
+- Styles that sound far off, and what you changed to get them right.
 - Controls whose effect on the guitar does not match what HuBox shows.
 - Anything that was hard to understand.
 
